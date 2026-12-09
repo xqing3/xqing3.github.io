@@ -251,18 +251,6 @@ section > h2::before {
 .thesis.area-omics { border-left-color: var(--omics); }
 .thesis.area-ml { border-left-color: var(--ml); }
 
-/* ---------- Featured ---------- */
-
-#featured > h3 {
-  font-size: clamp(1.35rem, 3vw, 1.7rem);
-  margin: 0 0 0.6rem;
-  padding-left: 1rem;
-  border-left: 4px solid var(--featured);
-}
-#featured > p { max-width: 42em; }
-#featured > p:last-child { font-weight: 600; }
-#featured > p:last-child a { text-decoration-color: var(--featured); text-decoration-thickness: 2px; }
-
 .tools {
   font-family: var(--mono);
   font-size: 0.8rem;
@@ -301,6 +289,32 @@ section > h2::before {
   text-transform: uppercase;
   color: var(--ink-3);
 }
+.card.featured { grid-column: 1 / -1; padding: 1.25rem 1.25rem 1.25rem 1.6rem; }
+.card.featured::before { width: 6px; }
+.card.featured h3 { font-size: clamp(1.3rem, 3vw, 1.6rem); margin-bottom: 0.5rem; }
+.card.featured > p { font-size: 1rem; color: var(--ink); max-width: 42em; }
+.card.featured .tools { margin-top: 0.5rem; font-size: 0.8rem; color: var(--ink-2); }
+.card .badge {
+  margin: 0 0 0.5rem;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+.card .badge::before { content: "★ "; color: var(--featured); }
+.card-links {
+  list-style: none;
+  margin: 0.9rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.5rem;
+  font-size: 0.925rem;
+  font-weight: 600;
+}
+.card-links a { text-decoration-color: var(--featured); text-decoration-thickness: 2px; }
+.card-links a::after { content: " →"; }
 .card.fun { background: transparent; border: 1px dashed var(--rule); }
 .card.fun::before { width: 3px; }
 
