@@ -537,3 +537,14 @@ footer {
     scroll-behavior: auto !important;
   }
 }
+
+/* ---------- Running text: even left and right edges ---------- */
+
+main p, main li {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+.tools, .meta, .badge, .card-links li, .status { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
+/* reference lists hold long names and links; justified they open wide gaps, so they stay left-aligned */
+.pubs li, details li { text-align: left; hyphens: manual; -webkit-hyphens: manual; }
